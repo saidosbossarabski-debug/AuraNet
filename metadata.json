@@ -1,0 +1,7 @@
+{
+  "name": " AuraNet",
+  "description": "The premium offline social experience. Share moments with hearts, express dissent with broken hearts, and chat privately—all stored locally.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
